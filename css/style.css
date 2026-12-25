@@ -11,6 +11,11 @@ body {
   line-height: 1.6;
 }
 
+main {
+  border-top: 1px solid #333;
+  padding-top: 14px;
+}
+
 body::selection {
   background: #ddd;
   color: #000000;
@@ -92,7 +97,6 @@ nav {
   border-top: 1px solid #333;
   border-bottom: 3px solid #333;
   margin-bottom: 4px;
-  padding: 8px 0;
 }
 
 nav a:first-child {
@@ -102,7 +106,7 @@ nav a:first-child {
 
 nav a {
   display: inline-block;
-  padding: 8px 14px;
+  padding: 14px;
   text-decoration: none;
   border-left: 1px solid #333;
 }
@@ -131,7 +135,7 @@ nav a.active {
 }
 
 .box-inner {
-  border: 2px solid #333;
+  border: 1px solid #333;
   padding: 26px;
 }
 
@@ -174,8 +178,7 @@ nav a.active {
   display: grid;
   grid-template-columns: 2fr 1fr;
   /* border-top: none; */
-  border-top: 1px solid #333;
-  padding-top: 24px;
+  padding-top: 4px;
 }
 
 .stories article,
@@ -282,6 +285,10 @@ button {
 button:hover {
   background: #111;
   color: #fff;
+}
+
+.projects article:first-child {
+  border-top: none;
 }
 
 .project {
