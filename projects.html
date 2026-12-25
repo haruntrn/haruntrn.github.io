@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projelerim</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@900&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <div class="top">
+          <span>Batman, Türkiye</span>
+          <span id="date"></span>
+        </div>
+        <div class="logo"><a href="index.html">Harun Turan</a></div>
+        <nav>
+          <a href="index.html">Ana Sayfa</a>
+          <a href="about.html">Hakkımda</a>
+          <a href="projects.html" class="active">Projelerim</a>
+          <a href="contact.html">İletişim</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Projelerim</h1>
+
+        <article class="project" id="cotodo">
+          <div class="photo">
+            <img src="images/cotodo.jpg" alt="Cotodo" />
+          </div>
+          <div>
+            <h2>Cotodo</h2>
+            <p>
+              Kişisel yapılacaklar listelerini ve ortak projeleri tek yerde
+              toplayan uygulama. iOS, Android ve web'de çalışıyor.
+            </p>
+            <ul>
+              <li>Listeler, kategoriler ve son tarihler</li>
+              <li>Ortak panolar, yorumlar ve bildirimler</li>
+              <li>Google ve Apple ile giriş</li>
+              <li>Türkçe dahil beş dil</li>
+            </ul>
+            <p>
+              <b>Mobil:</b> React Native, Expo, TypeScript, Firebase, RevenueCat
+            </p>
+            <p>
+              <b>Web:</b> Next.js, React, TypeScript, Tailwind CSS, Firebase
+            </p>
+            <p>
+              <a href="https://cotodo.app" target="_blank">cotodo.app</a> |
+              <a
+                href="https://apps.apple.com/tr/app/cotodo/id6758272608"
+                target="_blank"
+                >App Store</a
+              >
+              |
+              <a
+                href="https://play.google.com/store/apps/details?id=com.parlak.cotodo"
+                target="_blank"
+                >Google Play</a
+              >
+            </p>
+          </div>
+        </article>
+
+        <article class="project" id="comodoro">
+          <div class="photo">
+            <img
+              src="images/comodoro.jpg"
+              alt="Comodoro uygulamasının ekranları"
+            />
+          </div>
+          <div>
+            <h2>Comodoro</h2>
+            <p>
+              Ekiplerin birlikte kullandığı bir Pomodoro zamanlayıcısı. Herkes
+              aynı anda odaklanıyor, aynı anda mola veriyor.
+            </p>
+            <ul>
+              <li>Kişisel zamanlayıcı ve ekip zamanlayıcısı</li>
+              <li>Kendiliğinden başlayan ekip programları</li>
+              <li>Oturum geçmişi ve istatistikler</li>
+              <li>Cotodo'dan görev aktarma</li>
+            </ul>
+            <p>
+              <b>Mobil:</b> React Native, Expo, TypeScript, Firebase, RevenueCat
+            </p>
+            <p>
+              <b>Web:</b> Next.js, React, TypeScript, Tailwind CSS, Firebase
+            </p>
+            <p>
+              <a href="https://comodoro.app" target="_blank">comodoro.app</a> |
+              <a
+                href="https://apps.apple.com/tr/app/comodoro/id6758549391"
+                target="_blank"
+                >App Store</a
+              >
+              |
+              <a
+                href="https://play.google.com/store/apps/details?id=com.parlak.comodoro"
+                target="_blank"
+                >Google Play</a
+              >
+            </p>
+          </div>
+        </article>
+
+        <article class="project" id="narfon-mobil">
+          <div class="photo">
+            <img
+              src="images/narfon-mobil.jpg"
+              alt="Nar Fon mobil uygulamasının giriş ekranı"
+            />
+          </div>
+          <div>
+            <h2>Nar Fon Mobil</h2>
+            <p>
+              Kitle fonlaması ve hisse yatırımı için mobil uygulama. Ekip olarak
+              geliştirdiğimiz bu projede Flutter geliştiricisi olarak yer aldım.
+              Clean Architecture ve SOLID prensiplerini uyguladık.
+            </p>
+            <p><b>Teknolojiler:</b> Flutter, Dart, Firebase, BLoC</p>
+            <p>
+              <a
+                href="https://apps.apple.com/tr/app/nar-fon/id6477319057?l=tr"
+                target="_blank"
+                >App Store</a
+              >
+              |
+              <a
+                href="https://play.google.com/store/apps/details?id=com.narfon.narapp"
+                target="_blank"
+                >Google Play</a
+              >
+            </p>
+          </div>
+        </article>
+
+        <article class="project" id="narfon-web">
+          <div class="photo">
+            <img src="images/narfon-web.jpg" alt="Nar Fon logosu" />
+          </div>
+          <div>
+            <h2>Nar Fon Platformu</h2>
+            <p>
+              Yatırımcılarla girişimleri buluşturan kitle fonlama platformunun
+              web sitesi. Bu projede de ekibin bir parçası olarak çalıştım.
+            </p>
+            <p>
+              <b>Teknolojiler:</b> Laravel, PHP, Bootstrap 5, JavaScript, SQL
+            </p>
+            <p>
+              <a href="https://narfon.com.tr" target="_blank">narfon.com.tr</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project no-photo" id="mikroservis">
+          <div>
+            <h2>Mikroservisler</h2>
+            <p>
+              Kimlik doğrulama, e-posta gönderimi ve loglama için ayrı ayrı
+              çalışan servisler.
+            </p>
+            <p><b>Teknolojiler:</b> Go, Docker, REST API, SQL</p>
+          </div>
+        </article>
+      </main>
+
+      <footer>
+        <p>© 2026 Harun Turan</p>
+      </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
